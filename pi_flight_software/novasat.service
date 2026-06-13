@@ -1,0 +1,18 @@
+[Unit]
+Description=NOVASAT Swarm Master Node
+After=network.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bansal
+WorkingDirectory=/home/bansal/pi_flight_software
+ExecStart=/usr/bin/python3 /home/bansal/pi_flight_software/watchdog.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+StandardOutput=append:/var/log/novasat.log
+StandardError=append:/var/log/novasat.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+engine_id,efficiency,thrust_variance,failure_probability
+Merlin-1C,0.98,0.02,0.01
+Merlin-1D,0.99,0.01,0.005
+Kestrel,0.95,0.05,0.03
+Raptor,0.99,0.015,0.008

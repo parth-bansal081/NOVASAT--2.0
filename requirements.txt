@@ -1,0 +1,11 @@
+PyQt6
+pyqtgraph
+PyOpenGL
+numpy
+scikit-learn
+pyserial
+geopy
+requests
+opencv-python
+pyotp
+qrcode

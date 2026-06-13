@@ -1,0 +1,6 @@
+# NOVASAT 2.0 — Raspberry Pi Dependencies
+# ULTRA-LITE MODE (Fits on any SD card)
+
+pyserial>=3.5
+# opencv, numpy, requests, scikit-learn removed to save ~1GB total space.
+# Vision features are disabled in this mode.
